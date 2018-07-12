@@ -16,7 +16,7 @@
 
 ## [Terraform Recommended Practices](https://www.terraform.io/docs/enterprise/guides/recommended-practices/index.html)
 
-（　参考）[HashiCorpとContinoがTerraformの推奨プラクティスを公開](https://www.infoq.com/jp/news/2018/01/terraform-recommended-practices)
+（参考）[HashiCorpとContinoがTerraformの推奨プラクティスを公開](https://www.infoq.com/jp/news/2018/01/terraform-recommended-practices)
 
 ## ブログ・記事
 
